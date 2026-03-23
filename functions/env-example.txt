@@ -1,0 +1,9 @@
+# Firebase Functions Environment Variables Example
+# Copy this file to configure your environment variables
+
+# IFTTT Webhook URL
+# Replace YOUR_TRIGGER_NAME and YOUR_WEBHOOK_KEY with actual values
+IFTTT_WEBHOOK_URL=https://maker.ifttt.com/trigger/YOUR_TRIGGER_NAME/with/key/YOUR_WEBHOOK_KEY
+
+# Note: For Firebase Functions, environment variables are set using:
+# firebase functions:config:set ifttt.webhook_url="YOUR_ACTUAL_URL"

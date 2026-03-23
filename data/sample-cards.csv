@@ -1,0 +1,70 @@
+dedupid,category,dayStamp,pageTitle,slug,prompt,response,promptLen,responseLen,reltimeTimezero,reltimeLast,semanticSid,sessionTitle,imageUrl,isPrivate
+card_001,science,20240115_0001,How do black holes form,how-do-black-holes-form,"How do black holes form?","Black holes form when massive stars exhaust their nuclear fuel and collapse under their own gravity. When a star with more than about 20 solar masses reaches the end of its life, it undergoes a supernova explosion. If the remaining core exceeds roughly 3 solar masses (the Tolman–Oppenheimer–Volkoff limit), no known force can prevent gravitational collapse into a singularity surrounded by an event horizon — a black hole.",28,410,0,45,session_001,Astrophysics Questions,,false
+card_002,science,20240115_0002,What is dark matter,what-is-dark-matter,"What is dark matter and how do we know it exists?","Dark matter is a hypothetical form of matter that doesn't interact with electromagnetic radiation — meaning it doesn't emit, absorb, or reflect light. We infer its existence from several gravitational effects: galaxy rotation curves spin faster than visible matter alone can explain, gravitational lensing bends light more than visible mass accounts for, and the cosmic microwave background shows density patterns consistent with roughly 27% of the universe being dark matter.",62,453,60,120,session_001,Astrophysics Questions,,false
+card_003,cooking,20240116_0001,Simple bread recipe,simple-bread-recipe,"Give me a simple bread recipe with just flour water salt and yeast","Here's a basic no-knead bread recipe:
+
+**Ingredients:**
+- 3 cups all-purpose flour (360g)
+- 1/4 teaspoon instant yeast
+- 1 1/4 teaspoons salt
+- 1 5/8 cups water (385ml), room temperature
+
+**Instructions:**
+1. Mix flour, yeast, and salt in a large bowl
+2. Add water and stir until a shaggy dough forms
+3. Cover with plastic wrap and let rest 12-18 hours at room temperature
+4. Fold dough onto a floured surface, shape into a ball
+5. Let rise 2 hours on parchment paper
+6. Preheat oven to 450°F with a Dutch oven inside
+7. Carefully place dough in hot Dutch oven, cover, bake 30 min
+8. Remove lid, bake 15 more minutes until golden brown
+
+The long fermentation develops flavor without kneading.",64,678,0,30,session_002,Kitchen Experiments,,false
+card_004,history,20240117_0001,Roman concrete durability,roman-concrete-durability,"Why has Roman concrete lasted 2000 years while modern concrete cracks in decades?","Roman concrete (opus caementicium) used volcanic ash (pozzolana) mixed with seawater and lime. Recent research has revealed two key factors:
+
+1. **Hot mixing**: Romans used quicklime that reacted exothermically during mixing, creating calcium-rich clasts. When cracks form, water seeps in and dissolves these clasts, which then recrystallize as calcium carbonate — essentially self-healing the concrete.
+
+2. **Seawater interaction**: The aluminium tobermorite crystals that form when volcanic ash reacts with seawater actually grow stronger over time, unlike Portland cement which degrades with salt exposure.
+
+Modern Portland cement achieves high initial strength but lacks these self-healing mechanisms. Researchers are now studying Roman formulations to develop more durable modern alternatives.",93,735,0,55,session_003,History Deep Dives,,false
+card_005,programming,20240117_0002,Explain recursion simply,explain-recursion-simply,"Explain recursion to me like I'm 10 years old","Imagine you're standing in a line of people, and you want to know how many people are in front of you.
+
+You could count everyone yourself. Or you could tap the person in front of you and ask: *""How many people are in front of you?""*
+
+That person does the same thing — taps the person in front of THEM and asks the same question.
+
+This keeps going until someone at the very front says *""Zero — nobody is in front of me!""*
+
+Then the answers come back: ""zero"" becomes ""one"" becomes ""two"" and so on, until the answer reaches you.
+
+**That's recursion**: solving a big problem by breaking it into the same smaller problem, over and over, until you hit a simple answer (the ""base case"") that doesn't need any more asking.",47,619,70,100,session_003,History Deep Dives,,false
+card_006,philosophy,20240118_0001,Ship of Theseus,ship-of-theseus,"What is the Ship of Theseus paradox?","The Ship of Theseus is a thought experiment about identity and change. The ancient Greek historian Plutarch described it:
+
+If Theseus's ship is preserved in a harbor, and over time every single plank of wood is gradually replaced as it decays, is the fully-repaired ship still the Ship of Theseus? And if someone collected all the old planks and rebuilt the original ship from them, which one is the ""real"" Ship of Theseus?
+
+This paradox touches on fundamental questions about identity:
+- Is an object defined by its physical components or by its continuity?
+- At what point does something become something else?
+- Does the pattern matter more than the material?
+
+Modern versions include: if you replace every cell in your body (which happens roughly every 7-10 years), are you still ""you""?",44,656,0,40,session_004,Philosophy Corner,,false
+card_007,science,20240119_0001,Why is the sky blue,why-is-the-sky-blue,"Why is the sky blue? And why are sunsets red?","Both phenomena are caused by Rayleigh scattering — the way Earth's atmosphere scatters sunlight.
+
+**Blue sky**: Sunlight contains all colors. When it enters the atmosphere, shorter wavelengths (blue/violet) scatter much more than longer wavelengths (red/orange). Blue light scatters roughly 5.5 times more than red light. Although violet scatters even more than blue, our eyes are more sensitive to blue, and some violet is absorbed in the upper atmosphere — so we see blue.
+
+**Red sunsets**: At sunset, sunlight travels through much more atmosphere to reach your eyes. By the time it arrives, most blue light has already been scattered away in other directions. What's left is the longer-wavelength reds and oranges, which pass through more directly.",51,634,0,35,session_005,Everyday Science,,false
+card_008,cooking,20240120_0001,Maillard reaction explained,maillard-reaction-explained,"What is the Maillard reaction and why does it make food taste good?","The Maillard reaction is a chemical reaction between amino acids and reducing sugars that occurs when food is heated above about 280°F (140°C). It's responsible for the brown color and complex flavors in:
+
+- Seared steak
+- Toasted bread
+- Roasted coffee
+- Baked cookies
+- Caramelized onions
+
+The reaction produces hundreds of different flavor compounds, which is why browned food tastes so much more complex than boiled or steamed food. It's NOT the same as caramelization (which involves only sugars, no amino acids).
+
+**Tips for better Maillard reaction:**
+- Pat meat dry before searing (water prevents browning)
+- Don't overcrowd the pan (steam inhibits browning)
+- Use high heat
+- A pinch of baking soda raises pH and accelerates the reaction",72,695,0,45,session_006,Kitchen Science,,false

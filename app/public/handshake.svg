@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Maximum size smiley face emoji icon -->
+  <!-- Face circle - using full viewBox -->
+  <circle cx="50" cy="50" r="49" fill="#fbbf24" stroke="#f59e0b" stroke-width="2"/>
+  
+  <!-- Eyes - larger and better positioned -->
+  <circle cx="35" cy="38" r="5" fill="#374151"/>
+  <circle cx="65" cy="38" r="5" fill="#374151"/>
+  
+  <!-- Smile - wider and more prominent -->
+  <path d="M25 62 Q50 85 75 62" 
+        fill="none" 
+        stroke="#374151" 
+        stroke-width="5" 
+        stroke-linecap="round"/>
+</svg>

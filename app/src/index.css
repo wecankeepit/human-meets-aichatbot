@@ -1,0 +1,459 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Caveat:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Force complete dark mode coverage */
+.dark * {
+  border-color: rgb(75 85 99);
+}
+
+.dark {
+  background-color: black !important;
+}
+
+/* Global background - will inherit from Tailwind classes */
+html, body {
+  transition: background-color 0.2s ease-in-out;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.dark html, .dark body {
+  background-color: black !important;
+}
+
+/* Ensure root element also has dark background */
+.dark #root {
+  background-color: black !important;
+  min-height: 100vh;
+}
+
+/* Remove any gray backgrounds from home button and calendar buttons */
+button[onclick*="handleHomeClick"],
+button[onclick*="handleMonthClick"],
+button[onclick*="handleYearClick"] {
+  background-color: transparent !important;
+  background: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Remove any default button styling that might add gray backgrounds */
+button {
+  background-color: transparent !important;
+  background: none !important;
+}
+
+/* Exception for modal navigation buttons - allow them to have backgrounds */
+button.modal-nav-button {
+  background-color: unset !important;
+  background: unset !important;
+}
+
+/* Exception for submit comment buttons - allow them to have blue backgrounds */
+button[type="submit"],
+.comment-submit-btn {
+  background-color: #2563eb !important;
+  background: #2563eb !important;
+}
+
+/* Force modal navigation button backgrounds to work properly */
+button.modal-nav-button.bg-gray-100 {
+  background-color: #f3f4f6 !important;
+  background: #f3f4f6 !important;
+}
+
+button.modal-nav-button.dark\:bg-gray-900 {
+  background-color: #111827 !important;
+  background: #111827 !important;
+}
+
+/* Ensure modal nav buttons have correct background in light mode */
+button.modal-nav-button:not(.dark) {
+  background-color: #f3f4f6 !important;
+  background: #f3f4f6 !important;
+}
+
+/* Ensure modal nav buttons have correct background in dark mode - match modal background */
+.dark button.modal-nav-button,
+button.modal-nav-button.dark {
+  background-color: #111827 !important;
+  background: #111827 !important;
+}
+
+/* Hover effects for modal nav buttons */
+button.modal-nav-button:hover:not(.dark) {
+  background-color: #e5e7eb !important;
+  background: #e5e7eb !important;
+}
+
+.dark button.modal-nav-button:hover,
+button.modal-nav-button.dark:hover {
+  background-color: #374151 !important;
+  background: #374151 !important;
+}
+
+/* Ensure buttons only have background when explicitly specified */
+button.bg-transparent,
+button[class*="bg-"]:not([class*="bg-transparent"]):not(.modal-nav-button) {
+  background-color: inherit !important;
+}
+
+/* Remove any focus or selection highlights that might appear as gray backgrounds */
+/* Exclude buttons that have focus:ring-* classes and modal nav buttons from this rule */
+button:focus:not([class*="focus:ring"]):not(.modal-nav-button),
+button:focus-visible:not([class*="focus:ring"]):not(.modal-nav-button),
+button:active:not([class*="focus:ring"]):not(.modal-nav-button) {
+  background-color: transparent !important;
+  background: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove any browser default button styling */
+button {
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+/* Global font family override */
+* {
+  font-family: 'Courier New', Courier, monospace !important;
+}
+
+/* Handwritten tagline override */
+.handwritten-tagline {
+  font-family: 'Caveat', 'Dancing Script', cursive !important;
+}
+
+/* Force sans-serif for tagline */
+.tagline-sans {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif !important;
+}
+
+/* Global dark mode styles */
+.dark {
+  color-scheme: dark;
+}
+
+/* Ensure smooth transitions for dark mode */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Algolia search highlighting styles - High specificity */
+/* Target both mark and em tags for search highlighting */
+mark, em,
+mark *, em *,
+div mark, div em,
+div mark *, div em *,
+.text-lg mark, .text-lg em,
+.text-lg mark *, .text-lg em *,
+.font-medium mark, .font-medium em,
+.font-medium mark *, .font-medium em *,
+[class*="text-"] mark, [class*="text-"] em,
+[class*="text-"] mark *, [class*="text-"] em * {
+  background-color: #fef08a !important; /* Yellow background */
+  color: #000 !important; /* Black text */
+  font-style: normal !important; /* Remove italics */
+  font-weight: inherit !important; /* Inherit font weight */
+  padding: 0.1em 0.2em !important; /* Add some padding */
+  border-radius: 0.2em !important; /* Rounded corners */
+  text-decoration: none !important; /* Remove any text decoration */
+  display: inline !important; /* Ensure inline display */
+}
+
+/* Use CSS custom properties if available */
+mark, em {
+  background-color: var(--mark-bg, #fef08a) !important;
+  color: var(--mark-color, #000) !important;
+}
+
+/* Force override for any remaining italic styles */
+.text-lg.font-medium mark, .text-lg.font-medium em,
+.text-lg.font-medium mark *, .text-lg.font-medium em *,
+.text-gray-800 mark, .text-gray-800 em,
+.text-gray-800 mark *, .text-gray-800 em *,
+.dark .text-gray-200 mark, .dark .text-gray-200 em,
+.dark .text-gray-200 mark *, .dark .text-gray-200 em * {
+  font-style: normal !important;
+  background-color: #fef08a !important;
+  color: #000 !important;
+  font-weight: inherit !important;
+  padding: 0.1em 0.2em !important;
+  border-radius: 0.2em !important;
+  text-decoration: none !important;
+  display: inline !important;
+}
+
+/* Conversation text formatting - preserve database formatting */
+.conversation-text {
+  line-height: 1.2;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  
+  /* Style paragraphs */
+  p {
+    margin-bottom: 0.375rem;
+  }
+  
+  p:last-child {
+    margin-bottom: 0;
+  }
+  
+  /* First paragraph has normal spacing since label is now inside it */
+  p:first-child {
+    margin-top: 0;
+  }
+  
+  /* Style lists */
+  ul, ol {
+    margin: 0.25rem 0;
+    padding-left: 1.5rem;
+  }
+  
+  ul {
+    list-style-type: disc;
+  }
+  
+  ol {
+    list-style-type: decimal;
+  }
+  
+  li {
+    margin-bottom: 0.125rem;
+  }
+  
+  /* Style blockquotes */
+  blockquote {
+    border-left: 4px solid #d1d5db;
+    padding-left: 1rem;
+    margin: 0.375rem 0;
+    font-style: italic;
+    color: #6b7280;
+  }
+  
+  .dark blockquote {
+    border-left-color: #4b5563;
+    color: #9ca3af;
+  }
+  
+  /* Style code blocks */
+  pre {
+    background-color: #f3f4f6;
+    border-radius: 0.375rem;
+    padding: 0.375rem;
+    margin: 0.25rem 0;
+    overflow-x: auto;
+    font-family: 'Courier New', monospace;
+    font-size: 0.875rem;
+  }
+  
+  .dark pre {
+    background-color: #374151;
+  }
+  
+  /* Style inline code */
+  code {
+    background-color: #f3f4f6;
+    padding: 0.125rem 0.25rem;
+    border-radius: 0.25rem;
+    font-family: 'Courier New', monospace;
+    font-size: 0.875rem;
+  }
+  
+  .dark code {
+    background-color: #374151;
+  }
+  
+  /* Style emphasis */
+  em {
+    font-style: italic;
+  }
+  
+  strong {
+    font-weight: 600;
+  }
+}
+
+/* Style headings specifically in card view (not modal) - make them darker */
+.card-content h1, .card-content h2, .card-content h3, .card-content h4, .card-content h5, .card-content h6,
+.conversation-text.card-content h1, .conversation-text.card-content h2, .conversation-text.card-content h3, .conversation-text.card-content h4, .conversation-text.card-content h5, .conversation-text.card-content h6 {
+  color: rgb(17 24 39) !important; /* text-gray-900 - much darker for better contrast */
+}
+
+.dark .card-content h1, .dark .card-content h2, .dark .card-content h3, .dark .card-content h4, .dark .card-content h5, .dark .card-content h6,
+.dark .conversation-text.card-content h1, .dark .conversation-text.card-content h2, .dark .conversation-text.card-content h3, .dark .conversation-text.card-content h4, .dark .conversation-text.card-content h5, .dark .conversation-text.card-content h6 {
+  color: rgb(156 163 175) !important; /* text-gray-400 - slightly darker than text-gray-500 */
+}
+
+/* Carousel animation */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+}
+
+/* Card expansion gradient and arrow styles */
+.card-gradient-overlay {
+  height: 48px; /* 12 * 4 = 48px to match h-12 */
+  background: linear-gradient(to top,
+    rgb(249 250 251) 0%,
+    rgba(249, 250, 251, 0.7) 30%,
+    rgba(249, 250, 251, 0.4) 60%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 10;
+  border-radius: 0; /* sharp corners */
+}
+
+.dark .card-gradient-overlay {
+  background: linear-gradient(to top, 
+    rgb(17 24 39) 0%, 
+    rgba(17, 24, 39, 0.7) 30%, 
+    rgba(17, 24, 39, 0.4) 60%, 
+    transparent 100%
+  );
+}
+
+/* Card hover animations */
+.card-hover {
+  transition: border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+  border-color: rgb(59 130 246);
+}
+
+.dark .card-hover:hover {
+  border-color: rgb(96 165 250);
+}
+
+
+
+/* Subtle pulse animation for new cards */
+@keyframes card-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.01);
+  }
+}
+
+.card-new {
+  animation: card-pulse 2s ease-in-out infinite;
+}
+
+.card-expand-arrow {
+  background: transparent;
+  border: none;
+  border-radius: 9999px;
+  padding: 6px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.card-expand-arrow:hover {
+  background: transparent;
+}
+
+.card-expand-arrow:hover svg {
+  color: rgb(59 130 246); /* text-blue-600 - blue color on hover */
+}
+
+.dark .card-expand-arrow {
+  background: transparent;
+  border: none;
+}
+
+.dark .card-expand-arrow:hover {
+  background: transparent;
+}
+
+.dark .card-expand-arrow:hover svg {
+  color: rgb(96 165 250); /* text-blue-400 - blue color on hover in dark mode */
+}
+
+/* Dark mode for buttons and interactive elements */
+.dark button:not(.card-expand-arrow):not([title*="Comments"]) {
+  background-color: rgb(55 65 81);
+  border-color: rgb(75 85 99);
+  color: rgb(229 231 235);
+}
+
+.dark button:hover:not(.card-expand-arrow):not([title*="Comments"]) {
+  background-color: rgb(75 65 81);
+  border-color: rgb(107 114 128);
+}
+
+/* Override global button transparency for calendar navigation buttons */
+.calendar-nav-button {
+  background-color: white !important;
+  background: white !important;
+}
+
+.dark .calendar-nav-button {
+  background-color: white !important;
+  background: white !important;
+}
+
+/* Dark mode for input elements - exclude search container */
+.dark input:not(.search-container input),
+.dark textarea,
+.dark select {
+  background-color: rgb(31 41 55);
+  border-color: rgb(75 85 99);
+  color: rgb(229 231 235);
+}
+
+/* Force search container to be transparent in dark mode */
+.dark .search-container,
+.dark .search-container input {
+  background-color: transparent !important;
+  background: none !important;
+  background-image: none !important;
+}
+
+.dark input:focus,
+.dark textarea:focus,
+.dark select:focus {
+  border-color: rgb(59 130 246);
+  outline: none;
+}
+
+/* Dark mode for scrollbar */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: rgb(31 41 55);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgb(75 85 99);
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgb(107 114 128);
+}
